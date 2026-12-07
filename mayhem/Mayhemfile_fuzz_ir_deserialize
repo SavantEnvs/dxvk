@@ -1,0 +1,11 @@
+project: savantenvs/dxvk
+target: fuzz_ir_deserialize
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_ir_deserialize/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ir_deserialize
+    libfuzzer: true
+    timeout: 5

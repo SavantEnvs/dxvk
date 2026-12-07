@@ -1,0 +1,11 @@
+project: savantenvs/dxvk
+target: fuzz_sm3_compile
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sm3_compile/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_sm3_compile
+    libfuzzer: true
+    timeout: 5
