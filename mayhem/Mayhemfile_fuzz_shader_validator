@@ -1,0 +1,11 @@
+project: savantenvs/dxvk
+target: fuzz_shader_validator
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_shader_validator/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_shader_validator
+    libfuzzer: true
+    timeout: 5
